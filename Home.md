@@ -1,8 +1,12 @@
 ## 开发环境搭建
 ### 预先准备
 ### VSCode+OpenOCD+JLink调试
-#### 1. vscode ->`File`->`Open Workspace from File...`,打开 */ODrive_Workspace.code-workspace*.
-#### 2. 添加*tup.config*文件
+#### 1.打开工程
+```bash
+git clone https://github.com/odriverobotics/ODrive.git
+```
+ 打开vscode ->`File`->`Open Workspace from File...`,打开 */ODrive_Workspace.code-workspace*.
+#### 2.配置tup
 + 修改文件名
 ```{bash}
 mv Firmware/tup.config.default Firmware/tup.config 
@@ -59,7 +63,7 @@ adapter speed 4000
 +.PHONY: stlink2-config flash-jlink gdb-stlink2 erase-stlink2 unlock-stlink2
 ```
 
-### 4. 配置VSCode
+#### 4. 配置VSCode
 + 修改*.vscode/task.json*文件
 
 ```patch
